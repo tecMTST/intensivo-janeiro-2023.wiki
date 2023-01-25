@@ -17,8 +17,35 @@ Faça esse botão ter um identificador. Precisamos dele para fazer o HTML intera
 </button>
 ```
 
+## Dar vida ao botão
+No arquivo js, precisamos identificar o botão, colocá-lo em uma variável
 
-criar botão de adicionar nota
-criar estrutura de eventos para capturar click
-evento chama uma ação direto - o c.log
-evento chama uma função que dispara console.log
+```js
+
+const botaoAddNota = document.getElementById('adicionar')
+
+```
+
+Agora podemos pensar em atribuir um **ouvido** nesse botão, para que ele identifica certas ações
+
+```js
+
+botaoAddNota.addEventListener('click', () => console.log('fui clicado'))
+
+```
+
+Nesse momento, o nosso botão está constantemente atento para ouvir um *click*, e nesse momento, ele vai dispara uma mensagem no nosso console (fui clicado)
+
+Podemos criar
+Podemos criar uma função e pedir para o click do botão executá-la. Por exemplo:
+
+
+```js
+
+function dizOi() {
+  console.log('oi')
+}
+
+botaoAddNota.addEventListener('click', () => dizOi())
+
+```
