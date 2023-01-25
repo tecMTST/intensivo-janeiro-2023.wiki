@@ -26,7 +26,7 @@ const botaoAddNota = document.getElementById('adicionar')
 
 ```
 
-Agora podemos pensar em atribuir um **ouvido** nesse botão, para que ele identifica certas ações
+Agora podemos pensar em atribuir um **ouvido** nesse botão, para que ele identifique certas ações.
 
 ```js
 
@@ -34,9 +34,8 @@ botaoAddNota.addEventListener('click', () => console.log('fui clicado'))
 
 ```
 
-Nesse momento, o nosso botão está constantemente atento para ouvir um *click*, e nesse momento, ele vai dispara uma mensagem no nosso console (fui clicado)
+Nesse momento, o nosso botão está constantemente atento para ouvir um *click*, e ele vai disparar uma mensagem no nosso console (fui clicado).
 
-Podemos criar
 Podemos criar uma função e pedir para o click do botão executá-la. Por exemplo:
 
 
@@ -49,3 +48,6 @@ function dizOi() {
 botaoAddNota.addEventListener('click', () => dizOi())
 
 ```
+
+
+### Parabéns! Você terminou a primeira etapa do projeto!
