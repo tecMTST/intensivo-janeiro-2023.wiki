@@ -3,7 +3,7 @@
 Dentro da tag body adicione o botão:
 ```html
 <button>
-  Add note
+  Adicionar Nota
 </button>
 ```
 
@@ -13,7 +13,7 @@ Faça esse botão ter um identificador. Precisamos dele para fazer o HTML intera
 
 ```html
 <button id="adicionar">
-  Add note
+  Adicionar Nota
 </button>
 ```
 
