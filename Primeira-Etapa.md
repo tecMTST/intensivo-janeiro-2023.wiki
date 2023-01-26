@@ -50,4 +50,20 @@ botaoAddNota.addEventListener('click', () => dizOi())
 ```
 
 
-### Parabéns! Você terminou a primeira etapa do projeto!
+** Parabéns! Você terminou a primeira etapa do projeto! **
+
+### Leitura complementar:
+
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button
+
+https://developer.mozilla.org/en-US/docs/Web/API/Document
+
+https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById
+
+https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
+
+https://developer.mozilla.org/en-US/docs/Web/API/console
+
+https://developer.mozilla.org/en-US/docs/Web/API/console/log
