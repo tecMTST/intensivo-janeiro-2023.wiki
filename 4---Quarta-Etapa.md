@@ -58,7 +58,7 @@ blocoNota.innerHTML = `
 Ok, agora precisamos *transportar* as anotações da nossa nota do `textarea` para a tag `p` recém criada. Para isso, vamos primeiro pegar o que escrevemos na nota e exibir no console:
 
 ```js
-const textoPrincipal = blocoNota.querySelector('textarea')
+const textoPrincipal = blocoNota.querySelector('.texto-nota')
 
 botaoEditar.addEventListener('click', () => {
     console.log(textoPrincipal.value)
@@ -115,10 +115,21 @@ Para vermos isso acontecendo, podemos colocar a classe `esconde` no nosso botão
 Mas não queremos esconder nosso botão, queremos esconder o `textarea` então alteramos o nosso código javascript:
 
 ```js
+blocoNota.innerHTML = `
+    <div class="cabecalho">
+      <button class="editar">🖊️</button>
+      <button class="apagar">🗑️</button>
+    </div>
+    <div class="area-nota">
+      <p class="area-futura-nota esconde"></p>
+      <textarea class="texto-nota"></textarea>
+    </div>
+  `
+
   botaoEditar.addEventListener('click', () => {
     if (textoPrincipal.value !== '') {
       areaFuturaNota.innerHTML = textoPrincipal.value
-      textoPrincipal.classList.toggle('esconde')
+      areaFuturaNota.classList.toggle('esconde')
     } else {
       console.log('nota vazia, não preciso salvá-la')
     }
@@ -126,6 +137,20 @@ Mas não queremos esconder nosso botão, queremos esconder o `textarea` então a
 ```
 
 A nova linha no código adiciona ou retira o nome de uma classe de uma tag. Ou seja, ao clicar novamente no botão de editar, podemos alterar a nossa nota *salva*.
+
+Agora precisamos ocultar o espaço da tag `p` enquanto estamos na edição da nota, para não vermos o texto da nossa nota duplicado. Para isso, iniciamos a tag com a classe que a oculta na visualização e adicionamos o mesmo raciocínio do `toggle` usado na área de texto da nossa nota:
+
+```js
+  botaoEditar.addEventListener('click', () => {
+    if (textoPrincipal.value !== '') {
+      areaFuturaNota.innerHTML = textoPrincipal.value
+      textoPrincipal.classList.toggle('esconde')
+      textoPrincipal.classList.toggle('esconde')
+    } else {
+      console.log('nota vazia, não preciso salvá-la')
+    }
+  })
+```
 
 ---
 
