@@ -96,10 +96,10 @@ Faremos o seguinte:
 function adicionarNota(textoParametro='') {
   // codigo...
   
+  const textoNota = blocoNota.querySelector('.texto-nota')
+
   if (textoParametro !== '') {
-    const textoNota = textoParametro
-  } else {
-    const textoNota = blocoNota.querySelector('.texto-nota')
+    textoNota.value = textoParametro
   }
   
   // codigo..
