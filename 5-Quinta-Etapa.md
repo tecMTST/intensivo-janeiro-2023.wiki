@@ -244,26 +244,15 @@ botaoApagar.addEventListener('click', () => {
 })
 ```
 
-Já para a edição de nota, vamos adicionar um outro `eventListener` dentro de nossa função `adicionarNota`:
+Já para a edição de nota, podemos aproveitar o `addEventListener` do botão de apagar, adicionando o `salvarNotas()` no final:
 ```js
-textoNota.addEventListener('input', (e) => {
-  const { value } = e.target
-
-  textoFuturaNota.innerHTML = value
+botaoApagar.addEventListener('click', () => {
+  console.log('botao de apagar foi clicado')
+  blocoNota.remove()
 
   salvarNotas()
 })
 ```
-Esse `eventListener` acontece sempre que houver um `input`, ou seja, uma entrada de texto.
-Cada letra que a gente escrever, vamos extraír o texto do `textarea` usando a linha:
-```js
-const { value } = e.target
-```
-Então, colocamos esse `value` (que contém o texto dentro de `textarea`) no `textoFuturaNota`:
-```js
-textoFuturaNota.innerHTML = value
-```
-Por fim, chamamos nossa função `salvarNotas`.
 
 ### Recuperando Notas
 
