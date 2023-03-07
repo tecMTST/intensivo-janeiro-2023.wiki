@@ -145,7 +145,7 @@ blocoNota.innerHTML = `
     if (textoPrincipal.value !== '') {
       areaFuturaNota.innerHTML = textoPrincipal.value
       textoPrincipal.classList.toggle('esconde')
-      textoPrincipal.classList.toggle('esconde')
+      areaFuturaNota.classList.toggle('esconde')
     } else {
       console.log('nota vazia, não preciso salvá-la')
     }
