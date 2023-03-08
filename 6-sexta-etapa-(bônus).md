@@ -144,7 +144,7 @@ Lembra quando usamos o **querySelector**? Pois bem, ambos usam a mesma forma de 
 - Para selecionar um elemento através da **classe**, escrevemos o nome da classe com um ponto antes: `.bloco-notas`, `.cabecalho`, `.esconde`.
 - Para selecionar um elemento pelo seu **id**, escrevemos o nome do id com um **#** antes, como o exemplo: `#adicionar`.
 
-E se eu quiser selecionar, por exemplo, um elemento `textarea` que está dentro de um elemento de uma classe? Podemos indicar os dois seletores separados por espaço:
+E se eu quiser selecionar, por exemplo, um elemento `textarea` que está dentro de um elemento de uma `classe`? Podemos indicar os dois seletores separados por espaço:
 
 ```css
 .classe textarea {
