@@ -135,7 +135,26 @@ Nesse trecho, podemos ver na primeira linha que vamos aplicar o estilo em cima d
 
 Cada tipo de propriedade recebe certos tipos de dados (como é o caso das cores em hexadecimal), não se assuste ao ver tantas siglas, palavras e símbolos novos. Css é algo muito importante e interessante de se aprender!
 
-Muito obrigado por ler o documento até aqui e até a próxima! Bora codar?
+## Seletores
+
+Perceberam que no CSS tem o nome de alguns elementos do HTML? E o nome de algumas das classes que criamos? Isso por que o CSS também precisa saber qual parte da página queremos mudar.
+Lembra quando usamos o **querySelector**? Pois bem, ambos usam a mesma forma de buscar elementos, esse método se chama **Seletor** ou *Selector*
+
+- Para selecionar um elemento HTML, escrevemos o nome da tag, por exemplo: `body`, `div`, `h1`.
+- Para selecionar um elemento através da **classe**, escrevemos o nome da classe com um ponto antes: `.bloco-notas`, `.cabecalho`, `.esconde`.
+- Para selecionar um elemento pelo seu **id**, escrevemos o nome do id com um **#** antes, como o exemplo: `#adicionar`.
+
+E se eu quiser selecionar, por exemplo, um elemento `textarea` que está dentro de um elemento de uma classe? Podemos indicar os dois seletores separados por espaço:
+
+```css
+.classe textarea {
+  ...
+}
+```
+
+
+Muito obrigado
+ por ler o documento até aqui e até a próxima! Bora codar?
 
 ## Leitura Complementar:
 
